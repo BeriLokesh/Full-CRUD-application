@@ -1,0 +1,10 @@
+{
+  "name": "notes-manager-fullstack",
+  "version": "1.0.0",
+  "description": "Full-Stack Notes Manager CRUD Application (React + Vite + Express + JSON)",
+  "scripts": {
+    "server": "node server/server.js",
+    "client": "npm --prefix client run dev"
+  }
+}
+
